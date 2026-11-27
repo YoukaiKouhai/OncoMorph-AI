@@ -1,0 +1,31 @@
+{
+  "mode": "quick",
+  "settings": {
+    "seed": 133,
+    "quick": {
+      "folds": 3,
+      "repeats": 1,
+      "inner": 2
+    },
+    "research": {
+      "folds": 5,
+      "repeats": 2,
+      "inner": 3
+    },
+    "alpha": 0.1,
+    "target_sensitivity": 0.95,
+    "ap_tolerance": 0.005
+  },
+  "data_sha256": "1425d9affa78ba8e53afc81d0ef8a19069ee10c4b21fe89b3cf514071b12ee33",
+  "versions": {
+    "scikit-learn": "1.7.1",
+    "numpy": "2.3.2",
+    "pandas": "2.3.1",
+    "scipy": "1.16.1",
+    "joblib": "1.5.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "imbalanced-learn": "0.14.0"
+  }
+}

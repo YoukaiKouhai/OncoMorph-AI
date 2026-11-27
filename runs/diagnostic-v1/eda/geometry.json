@@ -1,0 +1,6 @@
+{
+  "pca_2d_variance": 0.6374193879780192,
+  "condition_number": 353.89611329054355,
+  "pca_label_silhouette": 0.43161490883663106,
+  "umap_label_silhouette": 0.4844497740268707
+}

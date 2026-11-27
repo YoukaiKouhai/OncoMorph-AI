@@ -1,0 +1,13 @@
+.venv/
+.repro/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+*.log
+site-reproduction/
+runs/*
+!runs/diagnostic-v1/
+!runs/repeated-dev/

@@ -1,0 +1,2 @@
+# Keep the original source bytes so digest verification works on every checkout.
+data/data.csv -text whitespace=cr-at-eol

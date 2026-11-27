@@ -1,0 +1,742 @@
+model,fold,feature
+LR MI 3,0,radius_worst
+LR MI 3,0,perimeter_worst
+LR MI 3,0,area_worst
+LR MI 3,1,radius_worst
+LR MI 3,1,perimeter_worst
+LR MI 3,1,area_worst
+LR MI 3,2,concave points_mean
+LR MI 3,2,radius_worst
+LR MI 3,2,concave points_worst
+LR MI 3,3,radius_worst
+LR MI 3,3,perimeter_worst
+LR MI 3,3,area_worst
+LR MI 3,4,concave points_mean
+LR MI 3,4,radius_worst
+LR MI 3,4,perimeter_worst
+LR MI 3,5,radius_worst
+LR MI 3,5,perimeter_worst
+LR MI 3,5,area_worst
+LR MI 3,6,radius_worst
+LR MI 3,6,perimeter_worst
+LR MI 3,6,area_worst
+LR MI 3,7,concave points_mean
+LR MI 3,7,radius_worst
+LR MI 3,7,area_worst
+LR MI 3,8,concave points_mean
+LR MI 3,8,radius_worst
+LR MI 3,8,perimeter_worst
+LR MI 3,9,radius_worst
+LR MI 3,9,perimeter_worst
+LR MI 3,9,area_worst
+LR MI 5,0,concave points_mean
+LR MI 5,0,radius_worst
+LR MI 5,0,perimeter_worst
+LR MI 5,0,area_worst
+LR MI 5,0,concave points_worst
+LR MI 5,1,perimeter_mean
+LR MI 5,1,concave points_mean
+LR MI 5,1,radius_worst
+LR MI 5,1,perimeter_worst
+LR MI 5,1,area_worst
+LR MI 5,2,concave points_mean
+LR MI 5,2,radius_worst
+LR MI 5,2,perimeter_worst
+LR MI 5,2,area_worst
+LR MI 5,2,concave points_worst
+LR MI 5,3,concave points_mean
+LR MI 5,3,radius_worst
+LR MI 5,3,perimeter_worst
+LR MI 5,3,area_worst
+LR MI 5,3,concave points_worst
+LR MI 5,4,concave points_mean
+LR MI 5,4,radius_worst
+LR MI 5,4,perimeter_worst
+LR MI 5,4,area_worst
+LR MI 5,4,concave points_worst
+LR MI 5,5,concave points_mean
+LR MI 5,5,radius_worst
+LR MI 5,5,perimeter_worst
+LR MI 5,5,area_worst
+LR MI 5,5,concave points_worst
+LR MI 5,6,concave points_mean
+LR MI 5,6,radius_worst
+LR MI 5,6,perimeter_worst
+LR MI 5,6,area_worst
+LR MI 5,6,concave points_worst
+LR MI 5,7,concave points_mean
+LR MI 5,7,radius_worst
+LR MI 5,7,perimeter_worst
+LR MI 5,7,area_worst
+LR MI 5,7,concave points_worst
+LR MI 5,8,concave points_mean
+LR MI 5,8,radius_worst
+LR MI 5,8,perimeter_worst
+LR MI 5,8,area_worst
+LR MI 5,8,concave points_worst
+LR MI 5,9,concave points_mean
+LR MI 5,9,radius_worst
+LR MI 5,9,perimeter_worst
+LR MI 5,9,area_worst
+LR MI 5,9,concave points_worst
+LR MI 8,0,radius_mean
+LR MI 8,0,perimeter_mean
+LR MI 8,0,concavity_mean
+LR MI 8,0,concave points_mean
+LR MI 8,0,radius_worst
+LR MI 8,0,perimeter_worst
+LR MI 8,0,area_worst
+LR MI 8,0,concave points_worst
+LR MI 8,1,radius_mean
+LR MI 8,1,perimeter_mean
+LR MI 8,1,area_mean
+LR MI 8,1,concave points_mean
+LR MI 8,1,radius_worst
+LR MI 8,1,perimeter_worst
+LR MI 8,1,area_worst
+LR MI 8,1,concave points_worst
+LR MI 8,2,radius_mean
+LR MI 8,2,perimeter_mean
+LR MI 8,2,concavity_mean
+LR MI 8,2,concave points_mean
+LR MI 8,2,radius_worst
+LR MI 8,2,perimeter_worst
+LR MI 8,2,area_worst
+LR MI 8,2,concave points_worst
+LR MI 8,3,radius_mean
+LR MI 8,3,perimeter_mean
+LR MI 8,3,concave points_mean
+LR MI 8,3,area_se
+LR MI 8,3,radius_worst
+LR MI 8,3,perimeter_worst
+LR MI 8,3,area_worst
+LR MI 8,3,concave points_worst
+LR MI 8,4,radius_mean
+LR MI 8,4,perimeter_mean
+LR MI 8,4,concavity_mean
+LR MI 8,4,concave points_mean
+LR MI 8,4,radius_worst
+LR MI 8,4,perimeter_worst
+LR MI 8,4,area_worst
+LR MI 8,4,concave points_worst
+LR MI 8,5,radius_mean
+LR MI 8,5,perimeter_mean
+LR MI 8,5,area_mean
+LR MI 8,5,concave points_mean
+LR MI 8,5,radius_worst
+LR MI 8,5,perimeter_worst
+LR MI 8,5,area_worst
+LR MI 8,5,concave points_worst
+LR MI 8,6,radius_mean
+LR MI 8,6,perimeter_mean
+LR MI 8,6,area_mean
+LR MI 8,6,concave points_mean
+LR MI 8,6,radius_worst
+LR MI 8,6,perimeter_worst
+LR MI 8,6,area_worst
+LR MI 8,6,concave points_worst
+LR MI 8,7,perimeter_mean
+LR MI 8,7,concavity_mean
+LR MI 8,7,concave points_mean
+LR MI 8,7,area_se
+LR MI 8,7,radius_worst
+LR MI 8,7,perimeter_worst
+LR MI 8,7,area_worst
+LR MI 8,7,concave points_worst
+LR MI 8,8,radius_mean
+LR MI 8,8,perimeter_mean
+LR MI 8,8,concavity_mean
+LR MI 8,8,concave points_mean
+LR MI 8,8,radius_worst
+LR MI 8,8,perimeter_worst
+LR MI 8,8,area_worst
+LR MI 8,8,concave points_worst
+LR MI 8,9,radius_mean
+LR MI 8,9,perimeter_mean
+LR MI 8,9,area_mean
+LR MI 8,9,concave points_mean
+LR MI 8,9,radius_worst
+LR MI 8,9,perimeter_worst
+LR MI 8,9,area_worst
+LR MI 8,9,concave points_worst
+LR MI 10,0,radius_mean
+LR MI 10,0,perimeter_mean
+LR MI 10,0,area_mean
+LR MI 10,0,concavity_mean
+LR MI 10,0,concave points_mean
+LR MI 10,0,area_se
+LR MI 10,0,radius_worst
+LR MI 10,0,perimeter_worst
+LR MI 10,0,area_worst
+LR MI 10,0,concave points_worst
+LR MI 10,1,radius_mean
+LR MI 10,1,perimeter_mean
+LR MI 10,1,area_mean
+LR MI 10,1,concavity_mean
+LR MI 10,1,concave points_mean
+LR MI 10,1,area_se
+LR MI 10,1,radius_worst
+LR MI 10,1,perimeter_worst
+LR MI 10,1,area_worst
+LR MI 10,1,concave points_worst
+LR MI 10,2,radius_mean
+LR MI 10,2,perimeter_mean
+LR MI 10,2,area_mean
+LR MI 10,2,concavity_mean
+LR MI 10,2,concave points_mean
+LR MI 10,2,area_se
+LR MI 10,2,radius_worst
+LR MI 10,2,perimeter_worst
+LR MI 10,2,area_worst
+LR MI 10,2,concave points_worst
+LR MI 10,3,radius_mean
+LR MI 10,3,perimeter_mean
+LR MI 10,3,area_mean
+LR MI 10,3,concavity_mean
+LR MI 10,3,concave points_mean
+LR MI 10,3,area_se
+LR MI 10,3,radius_worst
+LR MI 10,3,perimeter_worst
+LR MI 10,3,area_worst
+LR MI 10,3,concave points_worst
+LR MI 10,4,radius_mean
+LR MI 10,4,perimeter_mean
+LR MI 10,4,area_mean
+LR MI 10,4,concavity_mean
+LR MI 10,4,concave points_mean
+LR MI 10,4,area_se
+LR MI 10,4,radius_worst
+LR MI 10,4,perimeter_worst
+LR MI 10,4,area_worst
+LR MI 10,4,concave points_worst
+LR MI 10,5,radius_mean
+LR MI 10,5,perimeter_mean
+LR MI 10,5,area_mean
+LR MI 10,5,concavity_mean
+LR MI 10,5,concave points_mean
+LR MI 10,5,area_se
+LR MI 10,5,radius_worst
+LR MI 10,5,perimeter_worst
+LR MI 10,5,area_worst
+LR MI 10,5,concave points_worst
+LR MI 10,6,radius_mean
+LR MI 10,6,perimeter_mean
+LR MI 10,6,area_mean
+LR MI 10,6,concavity_mean
+LR MI 10,6,concave points_mean
+LR MI 10,6,area_se
+LR MI 10,6,radius_worst
+LR MI 10,6,perimeter_worst
+LR MI 10,6,area_worst
+LR MI 10,6,concave points_worst
+LR MI 10,7,radius_mean
+LR MI 10,7,perimeter_mean
+LR MI 10,7,area_mean
+LR MI 10,7,concavity_mean
+LR MI 10,7,concave points_mean
+LR MI 10,7,area_se
+LR MI 10,7,radius_worst
+LR MI 10,7,perimeter_worst
+LR MI 10,7,area_worst
+LR MI 10,7,concave points_worst
+LR MI 10,8,radius_mean
+LR MI 10,8,perimeter_mean
+LR MI 10,8,area_mean
+LR MI 10,8,concavity_mean
+LR MI 10,8,concave points_mean
+LR MI 10,8,area_se
+LR MI 10,8,radius_worst
+LR MI 10,8,perimeter_worst
+LR MI 10,8,area_worst
+LR MI 10,8,concave points_worst
+LR MI 10,9,radius_mean
+LR MI 10,9,perimeter_mean
+LR MI 10,9,area_mean
+LR MI 10,9,concavity_mean
+LR MI 10,9,concave points_mean
+LR MI 10,9,area_se
+LR MI 10,9,radius_worst
+LR MI 10,9,perimeter_worst
+LR MI 10,9,area_worst
+LR MI 10,9,concave points_worst
+LR MI 15,0,radius_mean
+LR MI 15,0,perimeter_mean
+LR MI 15,0,area_mean
+LR MI 15,0,compactness_mean
+LR MI 15,0,concavity_mean
+LR MI 15,0,concave points_mean
+LR MI 15,0,radius_se
+LR MI 15,0,perimeter_se
+LR MI 15,0,area_se
+LR MI 15,0,radius_worst
+LR MI 15,0,perimeter_worst
+LR MI 15,0,area_worst
+LR MI 15,0,compactness_worst
+LR MI 15,0,concavity_worst
+LR MI 15,0,concave points_worst
+LR MI 15,1,radius_mean
+LR MI 15,1,perimeter_mean
+LR MI 15,1,area_mean
+LR MI 15,1,compactness_mean
+LR MI 15,1,concavity_mean
+LR MI 15,1,concave points_mean
+LR MI 15,1,radius_se
+LR MI 15,1,perimeter_se
+LR MI 15,1,area_se
+LR MI 15,1,radius_worst
+LR MI 15,1,perimeter_worst
+LR MI 15,1,area_worst
+LR MI 15,1,compactness_worst
+LR MI 15,1,concavity_worst
+LR MI 15,1,concave points_worst
+LR MI 15,2,radius_mean
+LR MI 15,2,perimeter_mean
+LR MI 15,2,area_mean
+LR MI 15,2,compactness_mean
+LR MI 15,2,concavity_mean
+LR MI 15,2,concave points_mean
+LR MI 15,2,radius_se
+LR MI 15,2,perimeter_se
+LR MI 15,2,area_se
+LR MI 15,2,radius_worst
+LR MI 15,2,perimeter_worst
+LR MI 15,2,area_worst
+LR MI 15,2,compactness_worst
+LR MI 15,2,concavity_worst
+LR MI 15,2,concave points_worst
+LR MI 15,3,radius_mean
+LR MI 15,3,perimeter_mean
+LR MI 15,3,area_mean
+LR MI 15,3,compactness_mean
+LR MI 15,3,concavity_mean
+LR MI 15,3,concave points_mean
+LR MI 15,3,radius_se
+LR MI 15,3,perimeter_se
+LR MI 15,3,area_se
+LR MI 15,3,radius_worst
+LR MI 15,3,perimeter_worst
+LR MI 15,3,area_worst
+LR MI 15,3,compactness_worst
+LR MI 15,3,concavity_worst
+LR MI 15,3,concave points_worst
+LR MI 15,4,radius_mean
+LR MI 15,4,perimeter_mean
+LR MI 15,4,area_mean
+LR MI 15,4,compactness_mean
+LR MI 15,4,concavity_mean
+LR MI 15,4,concave points_mean
+LR MI 15,4,radius_se
+LR MI 15,4,perimeter_se
+LR MI 15,4,area_se
+LR MI 15,4,radius_worst
+LR MI 15,4,perimeter_worst
+LR MI 15,4,area_worst
+LR MI 15,4,compactness_worst
+LR MI 15,4,concavity_worst
+LR MI 15,4,concave points_worst
+LR MI 15,5,radius_mean
+LR MI 15,5,perimeter_mean
+LR MI 15,5,area_mean
+LR MI 15,5,compactness_mean
+LR MI 15,5,concavity_mean
+LR MI 15,5,concave points_mean
+LR MI 15,5,radius_se
+LR MI 15,5,perimeter_se
+LR MI 15,5,area_se
+LR MI 15,5,radius_worst
+LR MI 15,5,perimeter_worst
+LR MI 15,5,area_worst
+LR MI 15,5,compactness_worst
+LR MI 15,5,concavity_worst
+LR MI 15,5,concave points_worst
+LR MI 15,6,radius_mean
+LR MI 15,6,perimeter_mean
+LR MI 15,6,area_mean
+LR MI 15,6,compactness_mean
+LR MI 15,6,concavity_mean
+LR MI 15,6,concave points_mean
+LR MI 15,6,radius_se
+LR MI 15,6,perimeter_se
+LR MI 15,6,area_se
+LR MI 15,6,radius_worst
+LR MI 15,6,perimeter_worst
+LR MI 15,6,area_worst
+LR MI 15,6,compactness_worst
+LR MI 15,6,concavity_worst
+LR MI 15,6,concave points_worst
+LR MI 15,7,radius_mean
+LR MI 15,7,perimeter_mean
+LR MI 15,7,area_mean
+LR MI 15,7,compactness_mean
+LR MI 15,7,concavity_mean
+LR MI 15,7,concave points_mean
+LR MI 15,7,radius_se
+LR MI 15,7,perimeter_se
+LR MI 15,7,area_se
+LR MI 15,7,radius_worst
+LR MI 15,7,perimeter_worst
+LR MI 15,7,area_worst
+LR MI 15,7,compactness_worst
+LR MI 15,7,concavity_worst
+LR MI 15,7,concave points_worst
+LR MI 15,8,radius_mean
+LR MI 15,8,perimeter_mean
+LR MI 15,8,area_mean
+LR MI 15,8,compactness_mean
+LR MI 15,8,concavity_mean
+LR MI 15,8,concave points_mean
+LR MI 15,8,radius_se
+LR MI 15,8,perimeter_se
+LR MI 15,8,area_se
+LR MI 15,8,radius_worst
+LR MI 15,8,perimeter_worst
+LR MI 15,8,area_worst
+LR MI 15,8,compactness_worst
+LR MI 15,8,concavity_worst
+LR MI 15,8,concave points_worst
+LR MI 15,9,radius_mean
+LR MI 15,9,perimeter_mean
+LR MI 15,9,area_mean
+LR MI 15,9,compactness_mean
+LR MI 15,9,concavity_mean
+LR MI 15,9,concave points_mean
+LR MI 15,9,radius_se
+LR MI 15,9,perimeter_se
+LR MI 15,9,area_se
+LR MI 15,9,radius_worst
+LR MI 15,9,perimeter_worst
+LR MI 15,9,area_worst
+LR MI 15,9,compactness_worst
+LR MI 15,9,concavity_worst
+LR MI 15,9,concave points_worst
+LR RFE,0,radius_mean
+LR RFE,0,area_mean
+LR RFE,0,concave points_mean
+LR RFE,0,radius_worst
+LR RFE,0,texture_worst
+LR RFE,0,perimeter_worst
+LR RFE,0,area_worst
+LR RFE,0,smoothness_worst
+LR RFE,1,area_mean
+LR RFE,1,concave points_mean
+LR RFE,1,radius_worst
+LR RFE,1,texture_worst
+LR RFE,1,perimeter_worst
+LR RFE,1,area_worst
+LR RFE,1,smoothness_worst
+LR RFE,1,concave points_worst
+LR RFE,2,concavity_mean
+LR RFE,2,concave points_mean
+LR RFE,2,radius_worst
+LR RFE,2,texture_worst
+LR RFE,2,perimeter_worst
+LR RFE,2,area_worst
+LR RFE,2,smoothness_worst
+LR RFE,2,concave points_worst
+LR RFE,3,radius_mean
+LR RFE,3,concavity_mean
+LR RFE,3,concave points_mean
+LR RFE,3,radius_worst
+LR RFE,3,texture_worst
+LR RFE,3,perimeter_worst
+LR RFE,3,area_worst
+LR RFE,3,smoothness_worst
+LR RFE,4,area_mean
+LR RFE,4,concave points_mean
+LR RFE,4,radius_worst
+LR RFE,4,texture_worst
+LR RFE,4,perimeter_worst
+LR RFE,4,area_worst
+LR RFE,4,smoothness_worst
+LR RFE,4,concave points_worst
+LR RFE,5,radius_mean
+LR RFE,5,area_mean
+LR RFE,5,concave points_mean
+LR RFE,5,radius_worst
+LR RFE,5,texture_worst
+LR RFE,5,perimeter_worst
+LR RFE,5,area_worst
+LR RFE,5,smoothness_worst
+LR RFE,6,radius_mean
+LR RFE,6,concave points_mean
+LR RFE,6,radius_worst
+LR RFE,6,texture_worst
+LR RFE,6,perimeter_worst
+LR RFE,6,area_worst
+LR RFE,6,smoothness_worst
+LR RFE,6,concavity_worst
+LR RFE,7,concave points_mean
+LR RFE,7,area_se
+LR RFE,7,radius_worst
+LR RFE,7,texture_worst
+LR RFE,7,perimeter_worst
+LR RFE,7,area_worst
+LR RFE,7,smoothness_worst
+LR RFE,7,concave points_worst
+LR RFE,8,area_mean
+LR RFE,8,concave points_mean
+LR RFE,8,radius_worst
+LR RFE,8,texture_worst
+LR RFE,8,perimeter_worst
+LR RFE,8,area_worst
+LR RFE,8,smoothness_worst
+LR RFE,8,concave points_worst
+LR RFE,9,radius_mean
+LR RFE,9,concave points_mean
+LR RFE,9,radius_worst
+LR RFE,9,texture_worst
+LR RFE,9,perimeter_worst
+LR RFE,9,area_worst
+LR RFE,9,smoothness_worst
+LR RFE,9,concave points_worst
+LR sparse,0,concave points_mean
+LR sparse,0,radius_worst
+LR sparse,0,texture_worst
+LR sparse,0,smoothness_worst
+LR sparse,0,concavity_worst
+LR sparse,0,concave points_worst
+LR sparse,0,symmetry_worst
+LR sparse,1,concavity_mean
+LR sparse,1,concave points_mean
+LR sparse,1,radius_worst
+LR sparse,1,texture_worst
+LR sparse,1,smoothness_worst
+LR sparse,1,concave points_worst
+LR sparse,1,symmetry_worst
+LR sparse,2,concave points_mean
+LR sparse,2,radius_worst
+LR sparse,2,texture_worst
+LR sparse,2,smoothness_worst
+LR sparse,2,concavity_worst
+LR sparse,2,concave points_worst
+LR sparse,2,symmetry_worst
+LR sparse,3,concavity_mean
+LR sparse,3,concave points_mean
+LR sparse,3,radius_worst
+LR sparse,3,texture_worst
+LR sparse,3,perimeter_worst
+LR sparse,3,smoothness_worst
+LR sparse,3,concavity_worst
+LR sparse,3,symmetry_worst
+LR sparse,4,concavity_mean
+LR sparse,4,concave points_mean
+LR sparse,4,radius_worst
+LR sparse,4,texture_worst
+LR sparse,4,smoothness_worst
+LR sparse,4,concave points_worst
+LR sparse,4,symmetry_worst
+LR sparse,5,concave points_mean
+LR sparse,5,radius_worst
+LR sparse,5,texture_worst
+LR sparse,5,smoothness_worst
+LR sparse,5,concavity_worst
+LR sparse,5,concave points_worst
+LR sparse,5,symmetry_worst
+LR sparse,6,concavity_mean
+LR sparse,6,concave points_mean
+LR sparse,6,radius_worst
+LR sparse,6,texture_worst
+LR sparse,6,perimeter_worst
+LR sparse,6,smoothness_worst
+LR sparse,6,concavity_worst
+LR sparse,6,symmetry_worst
+LR sparse,7,concavity_mean
+LR sparse,7,concave points_mean
+LR sparse,7,radius_worst
+LR sparse,7,texture_worst
+LR sparse,7,smoothness_worst
+LR sparse,7,concavity_worst
+LR sparse,7,concave points_worst
+LR sparse,7,symmetry_worst
+LR sparse,8,concave points_mean
+LR sparse,8,radius_worst
+LR sparse,8,texture_worst
+LR sparse,8,smoothness_worst
+LR sparse,8,concave points_worst
+LR sparse,8,symmetry_worst
+LR sparse,9,concave points_mean
+LR sparse,9,radius_worst
+LR sparse,9,texture_worst
+LR sparse,9,smoothness_worst
+LR sparse,9,concave points_worst
+LR sparse,9,symmetry_worst
+LR RFECV,0,concave points_mean
+LR RFECV,0,radius_worst
+LR RFECV,0,texture_worst
+LR RFECV,0,perimeter_worst
+LR RFECV,0,area_worst
+LR RFECV,1,radius_mean
+LR RFECV,1,texture_mean
+LR RFECV,1,perimeter_mean
+LR RFECV,1,area_mean
+LR RFECV,1,smoothness_mean
+LR RFECV,1,concavity_mean
+LR RFECV,1,concave points_mean
+LR RFECV,1,symmetry_mean
+LR RFECV,1,fractal_dimension_mean
+LR RFECV,1,radius_se
+LR RFECV,1,texture_se
+LR RFECV,1,area_se
+LR RFECV,1,smoothness_se
+LR RFECV,1,compactness_se
+LR RFECV,1,concavity_se
+LR RFECV,1,symmetry_se
+LR RFECV,1,fractal_dimension_se
+LR RFECV,1,radius_worst
+LR RFECV,1,texture_worst
+LR RFECV,1,perimeter_worst
+LR RFECV,1,area_worst
+LR RFECV,1,smoothness_worst
+LR RFECV,1,concavity_worst
+LR RFECV,1,concave points_worst
+LR RFECV,1,symmetry_worst
+LR RFECV,2,radius_mean
+LR RFECV,2,texture_mean
+LR RFECV,2,perimeter_mean
+LR RFECV,2,area_mean
+LR RFECV,2,concavity_mean
+LR RFECV,2,concave points_mean
+LR RFECV,2,fractal_dimension_mean
+LR RFECV,2,radius_se
+LR RFECV,2,perimeter_se
+LR RFECV,2,area_se
+LR RFECV,2,compactness_se
+LR RFECV,2,fractal_dimension_se
+LR RFECV,2,radius_worst
+LR RFECV,2,texture_worst
+LR RFECV,2,perimeter_worst
+LR RFECV,2,area_worst
+LR RFECV,2,smoothness_worst
+LR RFECV,2,concavity_worst
+LR RFECV,2,concave points_worst
+LR RFECV,2,symmetry_worst
+LR RFECV,3,radius_worst
+LR RFECV,3,texture_worst
+LR RFECV,3,perimeter_worst
+LR RFECV,3,area_worst
+LR RFECV,3,smoothness_worst
+LR RFECV,4,radius_mean
+LR RFECV,4,concavity_mean
+LR RFECV,4,concave points_mean
+LR RFECV,4,radius_se
+LR RFECV,4,radius_worst
+LR RFECV,4,texture_worst
+LR RFECV,4,perimeter_worst
+LR RFECV,4,area_worst
+LR RFECV,4,smoothness_worst
+LR RFECV,4,concave points_worst
+LR RFECV,5,radius_mean
+LR RFECV,5,texture_mean
+LR RFECV,5,perimeter_mean
+LR RFECV,5,area_mean
+LR RFECV,5,concavity_mean
+LR RFECV,5,concave points_mean
+LR RFECV,5,fractal_dimension_mean
+LR RFECV,5,radius_se
+LR RFECV,5,area_se
+LR RFECV,5,smoothness_se
+LR RFECV,5,compactness_se
+LR RFECV,5,fractal_dimension_se
+LR RFECV,5,radius_worst
+LR RFECV,5,texture_worst
+LR RFECV,5,perimeter_worst
+LR RFECV,5,area_worst
+LR RFECV,5,smoothness_worst
+LR RFECV,5,concavity_worst
+LR RFECV,5,concave points_worst
+LR RFECV,5,symmetry_worst
+LR RFECV,6,radius_mean
+LR RFECV,6,perimeter_mean
+LR RFECV,6,area_mean
+LR RFECV,6,concavity_mean
+LR RFECV,6,concave points_mean
+LR RFECV,6,area_se
+LR RFECV,6,fractal_dimension_se
+LR RFECV,6,radius_worst
+LR RFECV,6,texture_worst
+LR RFECV,6,perimeter_worst
+LR RFECV,6,area_worst
+LR RFECV,6,smoothness_worst
+LR RFECV,6,concavity_worst
+LR RFECV,6,concave points_worst
+LR RFECV,6,symmetry_worst
+LR RFECV,7,radius_worst
+LR RFECV,7,texture_worst
+LR RFECV,7,perimeter_worst
+LR RFECV,7,area_worst
+LR RFECV,7,smoothness_worst
+LR RFECV,8,radius_mean
+LR RFECV,8,area_mean
+LR RFECV,8,concavity_mean
+LR RFECV,8,concave points_mean
+LR RFECV,8,radius_se
+LR RFECV,8,area_se
+LR RFECV,8,compactness_se
+LR RFECV,8,fractal_dimension_se
+LR RFECV,8,radius_worst
+LR RFECV,8,texture_worst
+LR RFECV,8,perimeter_worst
+LR RFECV,8,area_worst
+LR RFECV,8,smoothness_worst
+LR RFECV,8,concavity_worst
+LR RFECV,8,concave points_worst
+LR RFECV,9,radius_mean
+LR RFECV,9,perimeter_mean
+LR RFECV,9,area_mean
+LR RFECV,9,concavity_mean
+LR RFECV,9,concave points_mean
+LR RFECV,9,radius_worst
+LR RFECV,9,texture_worst
+LR RFECV,9,perimeter_worst
+LR RFECV,9,area_worst
+LR RFECV,9,smoothness_worst
+LR sequential,0,texture_worst
+LR sequential,0,perimeter_worst
+LR sequential,0,area_worst
+LR sequential,0,smoothness_worst
+LR sequential,0,symmetry_worst
+LR sequential,1,radius_mean
+LR sequential,1,texture_worst
+LR sequential,1,perimeter_worst
+LR sequential,1,smoothness_worst
+LR sequential,1,symmetry_worst
+LR sequential,2,texture_mean
+LR sequential,2,area_se
+LR sequential,2,perimeter_worst
+LR sequential,2,area_worst
+LR sequential,2,smoothness_worst
+LR sequential,3,symmetry_mean
+LR sequential,3,radius_worst
+LR sequential,3,texture_worst
+LR sequential,3,perimeter_worst
+LR sequential,3,smoothness_worst
+LR sequential,4,concave points_mean
+LR sequential,4,radius_worst
+LR sequential,4,texture_worst
+LR sequential,4,perimeter_worst
+LR sequential,4,smoothness_worst
+LR sequential,5,concave points_mean
+LR sequential,5,texture_se
+LR sequential,5,texture_worst
+LR sequential,5,perimeter_worst
+LR sequential,5,symmetry_worst
+LR sequential,6,perimeter_mean
+LR sequential,6,symmetry_se
+LR sequential,6,texture_worst
+LR sequential,6,perimeter_worst
+LR sequential,6,smoothness_worst
+LR sequential,7,texture_worst
+LR sequential,7,perimeter_worst
+LR sequential,7,area_worst
+LR sequential,7,smoothness_worst
+LR sequential,7,symmetry_worst
+LR sequential,8,smoothness_se
+LR sequential,8,texture_worst
+LR sequential,8,perimeter_worst
+LR sequential,8,area_worst
+LR sequential,8,smoothness_worst
+LR sequential,9,texture_worst
+LR sequential,9,perimeter_worst
+LR sequential,9,area_worst
+LR sequential,9,smoothness_worst
+LR sequential,9,symmetry_worst

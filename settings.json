@@ -1,0 +1,1 @@
+{"seed":133,"quick":{"folds":3,"repeats":1,"inner":2},"research":{"folds":5,"repeats":2,"inner":3},"alpha":0.1,"target_sensitivity":0.95,"ap_tolerance":0.005}
